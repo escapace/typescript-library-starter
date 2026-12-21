@@ -10,7 +10,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@escapace/pnpm-pack": "0.9.2",
+    "@escapace/pnpm-pack": "0.9.3",
     "@escapace/syncpack-configuration": "0.3.0",
     "@ls-lint/ls-lint": "2.3.2",
     "@types/node": "24.19.4",
